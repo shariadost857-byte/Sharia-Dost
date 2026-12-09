@@ -1,0 +1,1954 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SHARIA | IT Specialist, Web &amp; Graphic Designer &amp; Computer Documentation Educator</title>
+  <meta name="description" content="Official Portfolio of Sharia — Versatile IT Specialist, Web Designer, Graphic Designer, Computer Office Documentation Specialist &amp; Educator." />
+
+  <!-- Free Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Free Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <style>
+    :root {
+      --bg-primary: #080c15;
+      --bg-secondary: #101726;
+      --bg-card: #151f33;
+      --bg-card-hover: #1c2942;
+      --text-primary: #f3f4f6;
+      --text-secondary: #b8c2d4;
+      --accent-gold: #fbbf24;
+      --accent-cyan: #22d3ee;
+      --accent-blue: #3b82f6;
+      --accent-purple: #8b5cf6;
+      --accent-gradient: linear-gradient(135deg, #0891b2 0%, #2563eb 100%);
+      --design-gradient: linear-gradient(135deg, #7c3aed 0%, #db2777 100%);
+      --border-color: rgba(255, 255, 255, 0.11);
+      --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.55), 0 8px 10px -6px rgba(0, 0, 0, 0.45);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, .serif-font {
+      font-family: 'Playfair Display', serif;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-cyan);
+      outline-offset: 3px;
+    }
+
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 1rem;
+      z-index: 2500;
+      background: var(--accent-cyan);
+      color: #060b14;
+      font-weight: 700;
+      padding: 0.65rem 1.1rem;
+      border-radius: 0 0 8px 8px;
+      transition: top 0.2s ease;
+    }
+
+    .skip-link:focus {
+      top: 0;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(8, 12, 21, 0.94);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .nav-container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 0.95rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-size: 1.4rem;
+      font-weight: 700;
+      letter-spacing: 0.8px;
+      color: var(--text-primary);
+    }
+
+    .logo span {
+      color: var(--accent-cyan);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.35rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 0.87rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.3s ease;
+      padding: 0.25rem 0;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent-cyan);
+    }
+
+    .menu-toggle {
+      display: none;
+      background: none;
+      border: 1px solid transparent;
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-size: 1.45rem;
+      padding: 0.35rem 0.6rem;
+      cursor: pointer;
+    }
+
+    /* Layout Helpers */
+    section {
+      padding: 5.5rem 1.5rem;
+      max-width: 1260px;
+      margin: 0 auto;
+      scroll-margin-top: 4.5rem;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 3.2rem;
+    }
+
+    .section-subtitle {
+      color: var(--accent-cyan);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 0.45rem;
+    }
+
+    .section-title {
+      font-size: 2.35rem;
+      color: var(--text-primary);
+      margin-bottom: 0.85rem;
+    }
+
+    .section-desc {
+      color: var(--text-secondary);
+      max-width: 780px;
+      margin: 0 auto;
+      font-size: 1rem;
+    }
+
+    /* Hero Section */
+    #home {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding-top: 7rem;
+      background: radial-gradient(circle at 82% 18%, rgba(6, 182, 212, 0.15), transparent 45%),
+                  radial-gradient(circle at 12% 82%, rgba(139, 92, 246, 0.12), transparent 45%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(6, 182, 212, 0.14);
+      border: 1px solid rgba(34, 211, 238, 0.35);
+      color: var(--accent-cyan);
+      padding: 0.42rem 1rem;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 500;
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-title {
+      font-size: 3.6rem;
+      line-height: 1.12;
+      margin-bottom: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(135deg, #22d3ee 0%, #60a5fa 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-role {
+      font-size: 1.16rem;
+      color: var(--accent-gold);
+      font-weight: 500;
+      margin-bottom: 1.1rem;
+    }
+
+    .hero-text {
+      color: var(--text-secondary);
+      font-size: 1.02rem;
+      margin-bottom: 1.85rem;
+      max-width: 650px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+      margin-bottom: 2.3rem;
+    }
+
+    .btn {
+      padding: 0.82rem 1.55rem;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn-primary {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      box-shadow: 0 4px 15px rgba(8, 145, 178, 0.35);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(34, 211, 238, 0.45);
+    }
+
+    .btn-design {
+      background: var(--design-gradient);
+      color: #ffffff;
+      box-shadow: 0 4px 15px rgba(124, 58, 237, 0.35);
+    }
+
+    .btn-design:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(219, 39, 119, 0.45);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      color: var(--text-primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-cyan);
+      background: rgba(34, 211, 238, 0.1);
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      padding-top: 1.45rem;
+      border-top: 1px solid var(--border-color);
+    }
+
+    .stat-item h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.65rem;
+      color: var(--text-primary);
+    }
+
+    .stat-item p {
+      font-size: 0.83rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-image-card {
+      position: relative;
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 20px;
+      padding: 1.2rem;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .hero-image-card img {
+      width: 100%;
+      height: 410px;
+      object-fit: cover;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .image-caption {
+      margin-top: 0.95rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .status-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      background: #22c55e;
+      border-radius: 50%;
+      margin-right: 6px;
+    }
+
+    /* Cards & Common Components */
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      border-color: rgba(34, 211, 238, 0.35);
+      transform: translateY(-4px);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .highlight-box {
+      background: var(--bg-secondary);
+      padding: 1rem;
+      border-radius: 10px;
+      border-left: 3px solid var(--accent-cyan);
+    }
+
+    .highlight-box h4 {
+      font-size: 0.93rem;
+      margin-bottom: 0.25rem;
+    }
+
+    .highlight-box p {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+    }
+
+    .interests-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      margin-top: 1rem;
+    }
+
+    .interest-card {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      padding: 0.95rem;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+    }
+
+    .interest-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+
+    /* Computer Concepts Visual Showcase */
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(275px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .concept-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .concept-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-cyan);
+    }
+
+    .concept-img-wrap {
+      position: relative;
+      height: 185px;
+      overflow: hidden;
+    }
+
+    .concept-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .concept-card:hover .concept-img-wrap img {
+      transform: scale(1.05);
+    }
+
+    .concept-tag {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      background: rgba(8, 12, 21, 0.94);
+      border: 1px solid rgba(34, 211, 238, 0.45);
+      color: var(--accent-cyan);
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+    }
+
+    .concept-body {
+      padding: 1.4rem;
+    }
+
+    .concept-body h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.08rem;
+      margin-bottom: 0.45rem;
+    }
+
+    .concept-body p {
+      color: var(--text-secondary);
+      font-size: 0.87rem;
+    }
+
+    /* Computer Courses & Subjects Video Hub */
+    .hub-banner {
+      background: linear-gradient(135deg, rgba(6, 182, 212, 0.14), rgba(59, 130, 246, 0.14));
+      border: 1px solid rgba(34, 211, 238, 0.32);
+      border-radius: 16px;
+      padding: 1.65rem 2rem;
+      margin-bottom: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.25rem;
+    }
+
+    .tab-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      justify-content: center;
+      margin-bottom: 2.15rem;
+    }
+
+    .tab-btn {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: var(--text-secondary);
+      padding: 0.68rem 1.25rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--accent-cyan);
+      color: var(--text-primary);
+    }
+
+    .tab-btn.active {
+      background: var(--accent-gradient);
+      color: #ffffff;
+      border-color: transparent;
+      box-shadow: 0 4px 14px rgba(8, 145, 178, 0.35);
+    }
+
+    .syllabus-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .chapter-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chapter-video-box {
+      position: relative;
+      height: 190px;
+      background: #060911;
+      overflow: hidden;
+    }
+
+    .chapter-video-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.78;
+    }
+
+    .video-overlay-btn {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: rgba(8, 12, 21, 0.48);
+      transition: background 0.25s ease;
+      cursor: pointer;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .video-overlay-btn:hover {
+      background: rgba(8, 12, 21, 0.28);
+    }
+
+    .play-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--accent-gradient);
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.15rem;
+      margin-bottom: 0.55rem;
+      box-shadow: 0 6px 20px rgba(8, 145, 178, 0.5);
+    }
+
+    .chapter-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      z-index: 2;
+      background: rgba(8, 12, 21, 0.94);
+      color: var(--accent-gold);
+      font-size: 0.73rem;
+      font-weight: 600;
+      padding: 0.26rem 0.72rem;
+      border-radius: 999px;
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      pointer-events: none;
+    }
+
+    .chapter-content {
+      padding: 1.45rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .chapter-content h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.1rem;
+      margin-bottom: 0.55rem;
+      color: var(--text-primary);
+    }
+
+    .chapter-topics {
+      list-style: none;
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      margin-bottom: 1.2rem;
+      flex: 1;
+    }
+
+    .chapter-topics li {
+      margin-bottom: 0.34rem;
+      padding-left: 1.15rem;
+      position: relative;
+    }
+
+    .chapter-topics li::before {
+      content: "•";
+      color: var(--accent-cyan);
+      position: absolute;
+      left: 0;
+      font-weight: bold;
+    }
+
+    .chapter-actions {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-sm {
+      padding: 0.52rem 0.95rem;
+      font-size: 0.82rem;
+      border-radius: 7px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      cursor: pointer;
+    }
+
+    /* Skills & Certifications */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+    }
+
+    .skill-category-title {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.18rem;
+      margin-bottom: 1.4rem;
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      color: var(--accent-gold);
+    }
+
+    .cert-item {
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.15rem;
+      margin-bottom: 1rem;
+      border-left: 3px solid var(--accent-cyan);
+    }
+
+    .cert-year {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--accent-cyan);
+      background: rgba(34, 211, 238, 0.14);
+      padding: 0.18rem 0.65rem;
+      border-radius: 999px;
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-row {
+      margin-bottom: 1.05rem;
+    }
+
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 0.89rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .progress-bar {
+      width: 100%;
+      height: 8px;
+      background: var(--bg-secondary);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--accent-gradient);
+      border-radius: 999px;
+    }
+
+    /* Experience & Readiness */
+    .timeline {
+      position: relative;
+      border-left: 2px solid rgba(34, 211, 238, 0.35);
+      padding-left: 2rem;
+      margin-left: 0.75rem;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -2.6rem;
+      top: 0.3rem;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--accent-cyan);
+      border: 3px solid var(--bg-primary);
+    }
+
+    .timeline-date {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--accent-cyan);
+      background: rgba(34, 211, 238, 0.14);
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.6rem;
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 2rem;
+    }
+
+    .project-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-media {
+      position: relative;
+      height: 205px;
+      overflow: hidden;
+      background: #080c15;
+    }
+
+    .project-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .media-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(8, 12, 21, 0.94);
+      color: var(--accent-gold);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      padding: 0.3rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+
+    .project-body {
+      padding: 1.55rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-body h3 {
+      font-family: 'Inter', sans-serif;
+      font-size: 1.14rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .project-body p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+      margin-bottom: 1.2rem;
+      flex: 1;
+    }
+
+    .project-metrics {
+      display: flex;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .metric-pill {
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--accent-cyan);
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 0.3rem 0.72rem;
+      border-radius: 6px;
+    }
+
+    /* Education */
+    .edu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.75rem;
+    }
+
+    .edu-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 1.8rem;
+      display: flex;
+      gap: 1.1rem;
+      align-items: flex-start;
+    }
+
+    .edu-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: rgba(59, 130, 246, 0.18);
+      color: #93c5fd;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.3rem;
+      flex-shrink: 0;
+    }
+
+    .edu-year {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-gold);
+      margin-bottom: 0.25rem;
+    }
+
+    /* Contact */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 2.5rem;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      margin-bottom: 1.45rem;
+    }
+
+    .contact-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: rgba(34, 211, 238, 0.14);
+      color: var(--accent-cyan);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .form-group {
+      margin-bottom: 1.1rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.87rem;
+      font-weight: 500;
+      margin-bottom: 0.38rem;
+      color: var(--text-primary);
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 0.82rem 1rem;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: var(--bg-secondary);
+      color: var(--text-primary);
+      font-family: inherit;
+      font-size: 0.94rem;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus,
+    .form-group select:focus {
+      outline: 2px solid var(--accent-cyan);
+      outline-offset: 1px;
+      border-color: var(--accent-cyan);
+    }
+
+    /* Video Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.88);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-card);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: 16px;
+      max-width: 840px;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 8px;
+      color: var(--text-primary);
+      font-size: 1.35rem;
+      line-height: 1;
+      padding: 0.3rem 0.7rem;
+      cursor: pointer;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .modal-video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: none;
+      display: block;
+      background: #05080f;
+    }
+
+    footer {
+      border-top: 1px solid var(--border-color);
+      padding: 2.2rem 1.5rem;
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .about-grid,
+      .skills-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        font-size: 2.6rem;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--bg-secondary);
+        flex-direction: column;
+        padding: 1.5rem;
+        border-bottom: 1px solid var(--border-color);
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo">SHARIA<span>.IT</span></a>
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        <i class="fas fa-bars" aria-hidden="true"></i>
+      </button>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#concepts">Computer Concepts</a></li>
+          <li><a href="#courses-hub">Computer Courses &amp; Videos</a></li>
+          <li><a href="#skills">Skills &amp; Training</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Home / Hero Section -->
+    <section id="home" aria-labelledby="heroHeading">
+      <div class="hero-grid">
+        <div>
+          <div class="badge">
+            <i class="fas fa-laptop-code" aria-hidden="true"></i> Available for International Remote IT, Design, Office Documentation &amp; Teaching Roles
+          </div>
+          <h1 id="heroHeading" class="hero-title"><span>SHARIA</span></h1>
+          <p class="hero-role">Information Technology (I.T.) Specialist | Web &amp; Graphics Designer | Office Documentation &amp; Computer Courses Educator</p>
+          <p class="hero-text">
+            Motivated and versatile IT, Web &amp; Graphics Design, and Computer Office Documentation specialist with a strong academic foundation in Science (A.D.S-II) and certified training from Arena Multimedia, Infra Professional Training Center, and Mark-1 Computer Institute. Dedicated to delivering high-precision digital work, structured documentation, and engaging computer education for global remote teams and learners.
+          </p>
+          <div class="hero-buttons">
+            <a href="#courses-hub" class="btn btn-primary"><i class="fas fa-play-circle" aria-hidden="true"></i> Explore Computer Courses &amp; Videos</a>
+            <a href="#projects" class="btn btn-design"><i class="fas fa-palette" aria-hidden="true"></i> View IT, Web &amp; Design Work</a>
+            <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane" aria-hidden="true"></i> Hire / Book Remote Session</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h3>4+ Certs</h3>
+              <p>IT, Web, Graphics &amp; Management</p>
+            </div>
+            <div class="stat-item">
+              <h3>100%</h3>
+              <p>Office &amp; Computer Documentation</p>
+            </div>
+            <div class="stat-item">
+              <h3>A.D.S-II</h3>
+              <p>Associate Degree in Science</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image-card">
+          <!-- REPLACE WITH YOUR OWN PROFESSIONAL PORTRAIT PHOTO FILENAME (e.g., src="sharia-photo.jpg") -->
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Portrait of Sharia, IT Specialist, Web and Graphics Designer, and Computer Educator" />
+          <div class="image-caption">
+            <span><span class="status-dot" aria-hidden="true"></span>Open to Global Remote Work</span>
+            <span>Karachi, PK (UTC+5)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" aria-labelledby="aboutHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Career Objective &amp; Profile</span>
+        <h2 id="aboutHeading" class="section-title">About Sharia</h2>
+        <p class="section-desc">Combining analytical science discipline with hands-on Information Technology, creative Web &amp; Graphics Design, and comprehensive Office Computer Documentation.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="card">
+          <h3 style="margin-bottom: 1rem; font-size: 1.45rem;">Career Objective &amp; Multidisciplinary Strengths</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 1rem;">
+            <strong>Career Objective:</strong> I want a highly rewarding career where I can use my skills and knowledge for organizational and personal growth.
+          </p>
+          <p style="color: var(--text-secondary);">
+            Equipped with certified training in Information Technology (I.T.), Web Designing, Graphics Designing, Basic Management, and English Language, I excel in all kinds and types of computer field documentation, remote administrative operations, digital content creation, and foundational-to-advanced computer instruction.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-box">
+              <h4>IT &amp; Web Designing</h4>
+              <p>Responsive HTML/CSS websites, UI layouts &amp; digital tools</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Graphics Designing</h4>
+              <p>Branding, vector graphics, posters &amp; visual communication</p>
+            </div>
+            <div class="highlight-box">
+              <h4>Computer Documentation</h4>
+              <p>Complete MS Office suite, reports, formatting &amp; data entry</p>
+            </div>
+            <div class="highlight-box">
+              <h4>References</h4>
+              <p>Excellent reference will be available upon request</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="margin-bottom: 1.1rem; font-size: 1.45rem;">Core Interests &amp; Focus Areas</h3>
+          <p style="color: var(--text-secondary); font-size: 0.92rem; margin-bottom: 1rem;">
+            Driven by continuous digital learning, structured writing, and all forms of computer field work:
+          </p>
+
+          <div class="interests-grid">
+            <div class="interest-card">
+              <div class="interest-icon"><i class="fas fa-file-word" aria-hidden="true"></i></div>
+              <div>
+                <h4 style="font-size: 0.9rem;">All Computer Documentation</h4>
+                <p style="font-size: 0.78rem; color: var(--text-secondary);">All kinds &amp; types of documentation of computer field [like office work]</p>
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon"><i class="fas fa-pen-nib" aria-hidden="true"></i></div>
+              <div>
+                <h4 style="font-size: 0.9rem;">Writing &amp; Content</h4>
+                <p style="font-size: 0.78rem; color: var(--text-secondary);">Professional reports, drafting &amp; structured written work</p>
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+              <div>
+                <h4 style="font-size: 0.9rem;">Continuous Learning</h4>
+                <p style="font-size: 0.78rem; color: var(--text-secondary);">Mastering emerging IT, web &amp; multimedia technologies</p>
+              </div>
+            </div>
+
+            <div class="interest-card">
+              <div class="interest-icon"><i class="fas fa-gamepad" aria-hidden="true"></i></div>
+              <div>
+                <h4 style="font-size: 0.9rem;">Gaming &amp; Interactive Media</h4>
+                <p style="font-size: 0.78rem; color: var(--text-secondary);">Digital interactivity, UI engagement &amp; multimedia systems</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Computer Work & Courses Concepts Visual Section -->
+    <section id="concepts" aria-labelledby="conceptsHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Visual Tech &amp; Digital Pedagogy</span>
+        <h2 id="conceptsHeading" class="section-title">All Types of Computer Work &amp; Core Concepts</h2>
+        <p class="section-desc">Visual breakdown of essential Information Technology, Office Documentation, Web Development, and Graphic Design workflows.</p>
+      </div>
+
+      <div class="concepts-grid">
+        <div class="concept-card">
+          <div class="concept-img-wrap">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Office desk with laptop and financial or documentation planning sheets" />
+            <span class="concept-tag">Office &amp; Documentation</span>
+          </div>
+          <div class="concept-body">
+            <h3>All Types of Computer &amp; Office Documentation</h3>
+            <p>End-to-end mastery of MS Word reports, Excel spreadsheets/formulas, PowerPoint presentations, PDF conversion, data management, and formal business correspondence.</p>
+          </div>
+        </div>
+
+        <div class="concept-card">
+          <div class="concept-img-wrap">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" alt="Responsive web design layout wireframe and interface preview on screen" />
+            <span class="concept-tag">Web Designing</span>
+          </div>
+          <div class="concept-body">
+            <h3>Responsive Web Designing &amp; UI Architecture</h3>
+            <p>Structuring clean, mobile-first websites with HTML5, CSS3, JavaScript, wireframing, typography systems, and user-centered web layouts.</p>
+          </div>
+        </div>
+
+        <div class="concept-card">
+          <div class="concept-img-wrap">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Graphic design color swatches, layout tools, and visual branding workspace" />
+            <span class="concept-tag">Graphics Designing</span>
+          </div>
+          <div class="concept-body">
+            <h3>Graphics Designing, Vector Art &amp; Branding</h3>
+            <p>Creating logos, brochures, social media campaigns, photo retouching, color theory palettes, and print/digital visual layouts.</p>
+          </div>
+        </div>
+
+        <div class="concept-card">
+          <div class="concept-img-wrap">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Close-up of a computer circuit board representing Information Technology systems" />
+            <span class="concept-tag">Information Technology (I.T.)</span>
+          </div>
+          <div class="concept-body">
+            <h3>IT Systems, Databases, Networking &amp; Cloud Tools</h3>
+            <p>Understanding computer hardware/OS architecture, database fundamentals, internet security, cloud collaboration, and digital troubleshooting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Complete Computer Courses & All Computer Subjects Video Hub -->
+    <section id="courses-hub" aria-labelledby="coursesHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Complete Computer Curriculum &amp; Video Library</span>
+        <h2 id="coursesHeading" class="section-title">All Computer Courses, Subjects &amp; Video Lectures</h2>
+        <p class="section-desc">Explore structured chapters and video lessons covering all computer subjects aligned with Sharia's certifications: Office Automation &amp; Documentation, Web Designing, Graphics Designing, IT Fundamentals, Programming, and Management.</p>
+      </div>
+
+      <div class="hub-banner">
+        <div>
+          <h3 style="font-family: 'Inter', sans-serif; font-size: 1.18rem; color: var(--text-primary); margin-bottom: 0.25rem;">
+            <i class="fas fa-desktop" style="color: var(--accent-cyan);" aria-hidden="true"></i> Complete Computer Courses &amp; Practical Video Hub
+          </h3>
+          <p style="color: var(--text-secondary); font-size: 0.89rem;">
+            Filter by category below to explore chapters, practical topics, and playable video tutorials across every computer subject.
+          </p>
+        </div>
+        <span class="badge" id="moduleCountBadge" aria-live="polite" style="margin-bottom: 0;"><i class="fas fa-video" aria-hidden="true"></i> Showing 12 of 12 Modules</span>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="tab-controls" id="courseTabs" role="group" aria-label="Filter computer courses by subject category">
+        <button type="button" class="tab-btn active" data-filter="all" aria-pressed="true">All Computer Courses (12 Modules)</button>
+        <button type="button" class="tab-btn" data-filter="office" aria-pressed="false">Office Work &amp; Documentation</button>
+        <button type="button" class="tab-btn" data-filter="web" aria-pressed="false">Web Designing &amp; Coding</button>
+        <button type="button" class="tab-btn" data-filter="graphics" aria-pressed="false">Graphics &amp; Multimedia</button>
+        <button type="button" class="tab-btn" data-filter="it" aria-pressed="false">I.T. Systems, Databases &amp; Management</button>
+      </div>
+
+      <div class="syllabus-grid" id="computerCoursesGrid" aria-live="polite"></div>
+    </section>
+
+    <!-- Skills & Certified Training Section -->
+    <section id="skills" aria-labelledby="skillsHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Verified Training &amp; Competencies</span>
+        <h2 id="skillsHeading" class="section-title">Certified Computer Courses &amp; Professional Skills</h2>
+        <p class="section-desc">Formal certifications and practical technical skills extracted directly from Sharia's resume.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Certified Training Institutions -->
+        <div class="card">
+          <h3 class="skill-category-title"><i class="fas fa-certificate" aria-hidden="true"></i> Certified Computer &amp; Professional Courses</h3>
+
+          <div class="cert-item">
+            <span class="cert-year">2022</span>
+            <h4 style="font-size: 1.02rem; margin-bottom: 0.25rem;">Arena Multimedia</h4>
+            <p style="color: var(--accent-cyan); font-size: 0.88rem; font-weight: 500;">I.T [Information Technology] &bull; Web Designing Course &bull; Graphics Designing Course</p>
+          </div>
+
+          <div class="cert-item">
+            <span class="cert-year">2018</span>
+            <h4 style="font-size: 1.02rem; margin-bottom: 0.25rem;">Infra Professional Training Center</h4>
+            <p style="color: var(--accent-cyan); font-size: 0.88rem; font-weight: 500;">Information Technology [I.T]</p>
+          </div>
+
+          <div class="cert-item">
+            <span class="cert-year">2016</span>
+            <h4 style="font-size: 1.02rem; margin-bottom: 0.25rem;">Govt. Vocation Training Centre</h4>
+            <p style="color: var(--accent-cyan); font-size: 0.88rem; font-weight: 500;">English Language Course (Business &amp; Academic Communication)</p>
+          </div>
+
+          <div class="cert-item" style="margin-bottom: 0;">
+            <span class="cert-year">2015</span>
+            <h4 style="font-size: 1.02rem; margin-bottom: 0.25rem;">Mark-1 Computer Institute and Technology</h4>
+            <p style="color: var(--accent-cyan); font-size: 0.88rem; font-weight: 500;">Basic Management Course &amp; Computer Fundamentals</p>
+          </div>
+        </div>
+
+        <!-- Technical & Remote Work Proficiencies -->
+        <div class="card">
+          <h3 class="skill-category-title"><i class="fas fa-tools" aria-hidden="true"></i> Technical &amp; Remote Office Proficiencies</h3>
+          <div id="technicalSkillsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Remote Readiness Section -->
+    <section id="experience" aria-labelledby="experienceHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Professional Readiness</span>
+        <h2 id="experienceHeading" class="section-title">Experience &amp; Practical Capabilities</h2>
+        <p class="section-desc">A motivated, project-ready specialist prepared to contribute immediately to remote international teams, digital studios, and educational institutions.</p>
+      </div>
+
+      <div class="card">
+        <div class="timeline">
+          <div style="position: relative;">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-date">Fresh &bull; Project-Trained &amp; Ready for Immediate Remote Onboarding</span>
+            <h3 style="font-family: 'Inter', sans-serif; font-size: 1.32rem; margin-bottom: 0.4rem;">
+              IT, Web &amp; Graphics Designer | Computer Office Documentation &amp; E-Learning Specialist
+            </h3>
+            <p style="color: var(--accent-gold); font-size: 0.94rem; margin-bottom: 1rem;">
+              Multi-Certified in Information Technology, Web Design, Graphics Design, Office Management &amp; English Communication
+            </p>
+            <ul style="color: var(--text-secondary); padding-left: 1.2rem; display: grid; gap: 0.65rem;">
+              <li><strong>Complete Computer &amp; Office Documentation:</strong> Proficient in preparing, formatting, and managing all kinds of business documents, spreadsheets, reports, invoices, and digital records.</li>
+              <li><strong>Web &amp; Visual Design:</strong> Trained at Arena Multimedia in creating responsive websites, user-friendly interfaces, social media graphics, and branding assets.</li>
+              <li><strong>Digital Instruction &amp; Mentoring:</strong> Skilled in breaking down complex computer courses and software workflows into clear, step-by-step visual lessons for beginners and students.</li>
+              <li><strong>Remote Collaboration &amp; Communication:</strong> Certified English language proficiency paired with strong organizational and basic management training for seamless remote teamwork.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" aria-labelledby="projectsHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Practical Portfolio Showcase</span>
+        <h2 id="projectsHeading" class="section-title">Featured Computer Work &amp; Course Projects</h2>
+        <p class="section-desc">Demonstrating practical capabilities across Web Designing, Graphics Designing, Office Documentation, and Computer Education.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=800&q=80" alt="Responsive web design interface mockup showcase" />
+            <span class="media-badge"><i class="fas fa-code" aria-hidden="true"></i> Web Designing</span>
+          </div>
+          <div class="project-body">
+            <h3>Modern Responsive Portfolio &amp; Educational Web Templates</h3>
+            <p>Designed and coded clean, dark-themed, mobile-responsive websites using HTML5, CSS3, and JavaScript tailored for educators, freelancers, and businesses.</p>
+            <div class="project-metrics">
+              <span class="metric-pill">HTML5 / CSS3 / JS</span>
+              <span class="metric-pill">Arena Multimedia Trained</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80" alt="Graphic design visual identity and layout materials" />
+            <span class="media-badge"><i class="fas fa-palette" aria-hidden="true"></i> Graphics Designing</span>
+          </div>
+          <div class="project-body">
+            <h3>Brand Identity, Flyers &amp; Digital Media Graphics Suite</h3>
+            <p>Created cohesive visual assets including logos, educational infographics, social media banners, and print-ready brochures using industry-standard design workflows.</p>
+            <div class="project-metrics">
+              <span class="metric-pill">Visual Branding</span>
+              <span class="metric-pill">Print &amp; Digital Media</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Office documentation workspace with analytics and report sheets" />
+            <span class="media-badge"><i class="fas fa-file-alt" aria-hidden="true"></i> Office Documentation</span>
+          </div>
+          <div class="project-body">
+            <h3>Complete Office Documentation &amp; Automated Reporting System</h3>
+            <p>Developed standardized MS Word templates, automated MS Excel data trackers, and executive PowerPoint decks for streamlined administrative and academic workflows.</p>
+            <div class="project-metrics">
+              <span class="metric-pill">MS Office Suite</span>
+              <span class="metric-pill">100% Accuracy</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" aria-labelledby="educationHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Academic Qualifications</span>
+        <h2 id="educationHeading" class="section-title">Educational Background</h2>
+        <p class="section-desc">Strong academic foundation in Science from Karachi's established educational boards and institutions.</p>
+      </div>
+
+      <div class="edu-grid">
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-graduation-cap" aria-hidden="true"></i></div>
+          <div>
+            <span class="edu-year">2023 &bull; [CONTINUE]</span>
+            <h3 style="font-family: 'Inter', sans-serif; font-size: 1.15rem; margin-bottom: 0.3rem;">A.D.S-II</h3>
+            <p style="color: var(--accent-cyan); font-weight: 500; font-size: 0.95rem;">Govt. Degree Girls College</p>
+            <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.4rem;">Associate Degree in Science (Continuing)</p>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-university" aria-hidden="true"></i></div>
+          <div>
+            <span class="edu-year">2017</span>
+            <h3 style="font-family: 'Inter', sans-serif; font-size: 1.15rem; margin-bottom: 0.3rem;">HSC Examination</h3>
+            <p style="color: var(--accent-cyan); font-weight: 500; font-size: 0.95rem;">Board of Intermediate Education Karachi</p>
+            <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.4rem;">Pre-Medical Group - Botany, Zoology, Physics, and Chemistry</p>
+          </div>
+        </div>
+
+        <div class="edu-card">
+          <div class="edu-icon"><i class="fas fa-school" aria-hidden="true"></i></div>
+          <div>
+            <span class="edu-year">2015</span>
+            <h3 style="font-family: 'Inter', sans-serif; font-size: 1.15rem; margin-bottom: 0.3rem;">SSC Examination</h3>
+            <p style="color: var(--accent-cyan); font-weight: 500; font-size: 0.95rem;">Board of Secondary Education Karachi</p>
+            <p style="color: var(--text-secondary); font-size: 0.85rem; margin-top: 0.4rem;">Science Group - Biology, Physics, and Chemistry</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" aria-labelledby="contactHeading">
+      <div class="section-header">
+        <span class="section-subtitle">Get In Touch</span>
+        <h2 id="contactHeading" class="section-title">Connect for Remote Work, Design &amp; Computer Courses</h2>
+        <p class="section-desc">Available for international remote IT roles, Web &amp; Graphics Design projects, Office Documentation support, and online computer tutoring.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="card">
+          <h3 style="font-size: 1.42rem; margin-bottom: 1.4rem;">Contact Details</h3>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-phone-alt" aria-hidden="true"></i></div>
+            <div>
+              <h4 style="font-size: 0.95rem;">Cell / WhatsApp</h4>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">0312-2412057</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+            <div>
+              <h4 style="font-size: 0.95rem;">Address &amp; Time Zone</h4>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">House No. E-11/37, Behind Jacob Line, Tanki 03, Karachi. (PKT / UTC+5)</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fas fa-globe" aria-hidden="true"></i></div>
+            <div>
+              <h4 style="font-size: 0.95rem;">Remote Availability</h4>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">Flexible scheduling for UK, Middle East, North America, and Asia-Pacific remote clients &amp; students.</p>
+            </div>
+          </div>
+
+          <div class="contact-item" style="margin-bottom: 0;">
+            <div class="contact-icon"><i class="fas fa-user-check" aria-hidden="true"></i></div>
+            <div>
+              <h4 style="font-size: 0.95rem;">Reference</h4>
+              <p style="color: var(--text-secondary); font-size: 0.92rem;">Excellent Reference will be available upon Request.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3 style="font-size: 1.42rem; margin-bottom: 1.2rem;">Send a Direct Inquiry</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name / Organization</label>
+              <input type="text" id="name" name="name" placeholder="e.g., Digital Agency / Academy / Client Name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="name@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Service / Course Inquiry</label>
+              <select id="subject" name="subject">
+                <option value="Remote IT & Office Documentation Role">Remote IT &amp; Office Documentation Role</option>
+                <option value="Web Designing Project / Tutoring">Web Designing Project / Tutoring</option>
+                <option value="Graphics Designing Project / Tutoring">Graphics Designing Project / Tutoring</option>
+                <option value="Complete Computer Courses (MS Office, IT, Web)">Complete Computer Courses (MS Office, IT, Web)</option>
+                <option value="Data Entry, Writing & Administrative Support">Data Entry, Writing &amp; Administrative Support</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Share details about your project, remote position, or computer course requirements..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message via WhatsApp
+            </button>
+            <p id="formFeedback" role="status" aria-live="polite" style="margin-top: 0.85rem; font-size: 0.87rem; color: var(--accent-cyan); display: none;"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Video Player Modal -->
+  <div class="modal-backdrop" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle" style="font-family: 'Inter', sans-serif; font-size: 1.05rem;">Computer Course Video Lecture</h3>
+        <button type="button" class="modal-close" id="closeModal" aria-label="Close video modal">&times;</button>
+      </div>
+      <iframe
+        id="modalIframe"
+        class="modal-video-frame"
+        title="Computer course video lecture player"
+        src=""
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> SHARIA &mdash; Information Technology, Web &amp; Graphics Design &amp; Computer Documentation Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile Menu Toggle with ARIA state
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    function setMenuState(isOpen) {
+      navLinks.classList.toggle('open', isOpen);
+      menuToggle.setAttribute('aria-expanded', String(isOpen));
+      menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+    }
+
+    menuToggle.addEventListener('click', () => {
+      const isOpen = !navLinks.classList.contains('open');
+      setMenuState(isOpen);
+    });
+
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => setMenuState(false));
+    });
+
+    // =========================================================================
+    // ALL COMPUTER COURSES, SUBJECTS & PRACTICAL VIDEO MODULES
+    // =========================================================================
+    const computerCoursesData = [
+      {
+        id: "mod-01",
+        category: "office",
+        badge: "Office Documentation • Module 01",
+        title: "MS Word & Complete Office Documentation",
+        image: "https://images.unsplash.com/photo-1586281380349-632531db7ed4?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Document layout and editing workspace for MS Word and office documentation",
+        topics: [
+          "Official letters, CV formatting, business reports, proposals & mail merge",
+          "Headers, footers, automated table of contents, citations & page layout",
+          "PDF conversion, document protection, templates & formal office writing"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Microsoft+Word+Complete+Tutorial+Office+Documentation",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Microsoft+Word+Complete+Course+Office+Documentation+Urdu+English"
+      },
+      {
+        id: "mod-02",
+        category: "office",
+        badge: "Office Documentation • Module 02",
+        title: "MS Excel, Spreadsheets & Data Management",
+        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Spreadsheet analytics dashboard and charts for MS Excel data management",
+        topics: [
+          "Essential formulas: VLOOKUP, XLOOKUP, INDEX-MATCH, IF & SUMIFS",
+          "Pivot tables, conditional formatting, data validation & dynamic charts",
+          "Office inventory sheets, payroll trackers, invoicing & data entry accuracy"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Microsoft+Excel+Full+Course+Formulas+Pivot+Tables",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Microsoft+Excel+Complete+Course+Office+Work+Urdu+English"
+      },
+      {
+        id: "mod-03",
+        category: "office",
+        badge: "Office Documentation • Module 03",
+        title: "MS PowerPoint, Google Workspace & Cloud Office",
+        image: "https://images.unsplash.com/photo-1557804506-669a67965ba0?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Team collaborating on presentations and cloud office documents",
+        topics: [
+          "Executive slide design, master slides, SmartArt, animations & transitions",
+          "Google Docs, Google Sheets, Google Slides & real-time cloud sharing",
+          "Professional email etiquette, calendar scheduling & remote file organization"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Microsoft+PowerPoint+Google+Workspace+Full+Tutorial",
+        youtubeSearch: "https://www.youtube.com/results?search_query=PowerPoint+and+Google+Workspace+Complete+Office+Course"
+      },
+      {
+        id: "mod-04",
+        category: "web",
+        badge: "Web Designing • Module 04",
+        title: "HTML5 & Semantic Web Structure",
+        image: "https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "HTML markup code displayed on a dark development screen",
+        topics: [
+          "HTML5 document structure, headings, lists, tables, forms & multimedia embeds",
+          "Semantic landmarks (header, main, section, article, footer) & WCAG accessibility (labels, alt text, keyboard focus)",
+          "SEO-friendly page structure, metadata & clean code organization"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=HTML5+Complete+Course+Web+Designing+Tutorial",
+        youtubeSearch: "https://www.youtube.com/results?search_query=HTML5+Full+Course+Web+Designing+Urdu+English"
+      },
+      {
+        id: "mod-05",
+        category: "web",
+        badge: "Web Designing • Module 05",
+        title: "CSS3, Flexbox, Grid & Responsive Design",
+        image: "https://images.unsplash.com/photo-1507721999472-8ed4421c4af2?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Front-end stylesheet code for responsive CSS3 layouts",
+        topics: [
+          "Modern CSS3 styling, dark-mode color palettes, gradients & custom typography",
+          "CSS Flexbox & Grid layouts for multi-column portfolio and business websites",
+          "Media queries for mobile, tablet & desktop responsive web design"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=CSS3+Flexbox+Grid+Responsive+Web+Design+Full+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=CSS3+Responsive+Web+Design+Complete+Course"
+      },
+      {
+        id: "mod-06",
+        category: "web",
+        badge: "Web Designing • Module 06",
+        title: "JavaScript Essentials & WordPress CMS",
+        image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Programming code editor used for JavaScript and WordPress development",
+        topics: [
+          "JavaScript DOM manipulation, interactive menus, modals & form validation",
+          "Building dynamic websites with WordPress themes, plugins & page builders",
+          "Free web hosting deployment (Netlify, GitHub Pages) & domain setup"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=JavaScript+DOM+WordPress+Web+Designing+Full+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=JavaScript+and+WordPress+Web+Designing+Complete+Course"
+      },
+      {
+        id: "mod-07",
+        category: "graphics",
+        badge: "Graphics Designing • Module 07",
+        title: "Adobe Photoshop — Photo Editing & Digital Composites",
+        image: "https://images.unsplash.com/photo-1572044162444-ad60f128bdea?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Digital photo editing and color grading workstation",
+        topics: [
+          "Layers, masks, pen tool selections, color correction & portrait retouching",
+          "Designing social media posts, YouTube thumbnails, banners & web mockups",
+          "Typography hierarchy, blending modes & export optimization for web/print"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Adobe+Photoshop+Complete+Course+Graphic+Design",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Adobe+Photoshop+Full+Course+Graphics+Designing+Urdu+English"
+      },
+      {
+        id: "mod-08",
+        category: "graphics",
+        badge: "Graphics Designing • Module 08",
+        title: "Adobe Illustrator — Vector Art, Logos & Branding",
+        image: "https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Vector design tools and color palette guide for logo and brand identity work",
+        topics: [
+          "Vector path creation, Bezier pen tool, shape builder & geometric grids",
+          "Logo design principles, brand style guides, business cards & stationery",
+          "Brochures, flyers, packaging dielines & scalable SVG/EPS print exports"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Adobe+Illustrator+Logo+Design+Vector+Graphics+Full+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Adobe+Illustrator+Complete+Course+Logo+and+Branding"
+      },
+      {
+        id: "mod-09",
+        category: "graphics",
+        badge: "Graphics & Multimedia • Module 09",
+        title: "Canva Pro, UI/UX Wireframing & Digital Media",
+        image: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Designer sketching UI wireframes and visual layout concepts",
+        topics: [
+          "Rapid brand templates, pitch decks, educational infographics & social kits",
+          "UI/UX wireframing fundamentals in Figma for websites and mobile apps",
+          "Introductory video editing & multimedia presentation production"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Figma+UI+UX+Canva+Graphic+Design+Complete+Tutorial",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Canva+and+Figma+UI+Design+Complete+Course"
+      },
+      {
+        id: "mod-10",
+        category: "it",
+        badge: "Information Technology • Module 10",
+        title: "Computer Fundamentals, Hardware & Operating Systems",
+        image: "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Hardware components and integrated circuits on a computer motherboard",
+        topics: [
+          "Computer architecture, CPU/memory/storage hardware & peripheral devices",
+          "Windows & Linux OS administration, file systems, backups & utilities",
+          "System troubleshooting, software installation & keyboard typing speed mastery"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Computer+Fundamentals+Hardware+Operating+Systems+IT+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Information+Technology+Computer+Fundamentals+Complete+Course"
+      },
+      {
+        id: "mod-11",
+        category: "it",
+        badge: "Information Technology • Module 11",
+        title: "Computer Networks, Internet Security & Databases (SQL)",
+        image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Server rack infrastructure representing networking and database systems",
+        topics: [
+          "LAN/WAN networking, IP addressing, DNS, HTTP/HTTPS & cloud computing",
+          "Cybersecurity hygiene, password protection, phishing prevention & data privacy",
+          "Relational database concepts, MS Access & SQL queries (SELECT, INSERT, JOIN)"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Computer+Networking+Cybersecurity+SQL+Database+Full+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Computer+Networking+and+Database+SQL+Complete+Course"
+      },
+      {
+        id: "mod-12",
+        category: "it",
+        badge: "Management & Communication • Module 12",
+        title: "IT Office Management & Business English Communication",
+        image: "https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80",
+        imageAlt: "Team members collaborating on laptops during a remote work session",
+        topics: [
+          "Project coordination, task tracking (Trello/Notion) & time management",
+          "Business English writing, client communication & remote interview readiness",
+          "Digital record keeping, workflow SOP documentation & team collaboration"
+        ],
+        videoEmbed: "https://www.youtube.com/embed?listType=search&list=Office+Management+Business+English+Communication+Course",
+        youtubeSearch: "https://www.youtube.com/results?search_query=Office+Management+and+Business+English+Communication+Course"
+      }
+    ];
+
+    const coursesById = Object.fromEntries(computerCoursesData.map(c => [c.id, c]));
+    const grid = document.getElementById('computerCoursesGrid');
+    const countBadge = document.getElementById('moduleCountBadge');
+
+    function renderCourses(filter = 'all') {
+      const filtered = filter === 'all'
+        ? computerCoursesData
+        : computerCoursesData.filter(item => item.category === filter);
+
+      countBadge.innerHTML = `<i class="fas fa-video" aria-hidden="true"></i> Showing ${filtered.length} of ${computerCoursesData.length} Modules`;
+
+      grid.innerHTML = filtered.map(course => `
+        <article class="chapter-card">
+          <div class="chapter-video-box">
+            <img src="${course.image}" alt="${course.imageAlt}" />
+            <span class="chapter-badge">${course.badge}</span>
+            <button
+              type="button"
+              class="video-overlay-btn"
+              data-course-id="${course.id}"
+              aria-label="Play video lesson for ${course.title}"
+            >
+              <span class="play-circle" aria-hidden="true"><i class="fas fa-play"></i></span>
+              <span style="font-size: 0.82rem; font-weight: 600; color: #fff;">Watch Course Video</span>
+            </button>
+          </div>
+          <div class="chapter-content">
+            <h3>${course.title}</h3>
+            <ul class="chapter-topics">
+              ${course.topics.map(t => `<li>${t}</li>`).join('')}
+            </ul>
+            <div class="chapter-actions">
+              <button
+                type="button"
+                class="btn-sm btn-primary"
+                data-course-id="${course.id}"
+              >
+                <i class="fas fa-play-circle" aria-hidden="true"></i> Play Video Lesson
+              </button>
+              <a
+                href="${course.youtubeSearch}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-sm btn-outline"
+              >
+                <i class="fab fa-youtube" style="color: #f87171;" aria-hidden="true"></i> Full Playlist <span class="sr-only">(opens in a new tab)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    renderCourses('all');
+
+    document.querySelectorAll('#courseTabs .tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#courseTabs .tab-btn').forEach(b => {
+          b.classList.remove('active');
+          b.setAttribute('aria-pressed', 'false');
+        });
+        btn.classList.add('active');
+        btn.setAttribute('aria-pressed', 'true');
+        renderCourses(btn.dataset.filter);
+      });
+    });
+
+    // Video Modal Controls with Focus Restoration & Escape Key Support
+    const videoModal = document.getElementById('videoModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalIframe = document.getElementById('modalIframe');
+    const closeModal = document.getElementById('closeModal');
+    let lastFocusedElement = null;
+
+    function openVideoModal(course, triggerEl) {
+      if (!course) return;
+      lastFocusedElement = triggerEl || document.activeElement;
+      modalTitle.textContent = course.title;
+      modalIframe.title = `${course.title} — Video Lesson`;
+      modalIframe.src = course.videoEmbed;
+      videoModal.classList.add('open');
+      closeModal.focus();
+    }
+
+    function closeVideoModal() {
+      if (!videoModal.classList.contains('open')) return;
+      videoModal.classList.remove('open');
+      modalIframe.src = '';
+      if (lastFocusedElement && typeof lastFocusedElement.focus === 'function') {
+        lastFocusedElement.focus();
+      }
+      lastFocusedElement = null;
+    }
+
+    grid.addEventListener('click', event => {
+      const trigger = event.target.closest('[data-course-id]');
+      if (!trigger) return;
+      const course = coursesById[trigger.getAttribute('data-course-id')];
+      openVideoModal(course, trigger);
+    });
+
+    closeModal.addEventListener('click', closeVideoModal);
+
+    videoModal.addEventListener('click', event => {
+      if (event.target === videoModal) {
+        closeVideoModal();
+      }
+    });
+
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape') {
+        if (videoModal.classList.contains('open')) {
+          closeVideoModal();
+        } else if (navLinks.classList.contains('open')) {
+          setMenuState(false);
+          menuToggle.focus();
+        }
+      }
+    });
+
+    // Technical & Remote Work Skills Bars with ARIA Progressbar Semantics
+    const technicalSkills = [
+      { name: "All Kinds of Computer & Office Documentation (MS Word, Excel, PPT)", level: 98 },
+      { name: "Information Technology (I.T.) Fundamentals & Digital Operations", level: 95 },
+      { name: "Web Designing (HTML5, CSS3, Responsive UI Layouts)", level: 92 },
+      { name: "Graphics Designing (Photoshop, Illustrator, Branding & Layouts)", level: 90 },
+      { name: "Professional Writing, Formatting & Data Reporting", level: 94 },
+      { name: "English Language & Remote Client Communication", level: 88 },
+      { name: "Basic Management, Organization & Time Management", level: 86 },
+      { name: "Online Teaching, E-Learning & Computer Course Mentoring", level: 90 }
+    ];
+
+    document.getElementById('technicalSkillsList').innerHTML = technicalSkills.map(skill => `
+      <div class="skill-row">
+        <div class="skill-info">
+          <span>${skill.name}</span>
+          <span style="color: var(--accent-cyan); font-weight: 600;">${skill.level}%</span>
+        </div>
+        <div
+          class="progress-bar"
+          role="progressbar"
+          aria-label="${skill.name}"
+          aria-valuenow="${skill.level}"
+          aria-valuemin="0"
+          aria-valuemax="100"
+        >
+          <div class="progress-fill" style="width: ${skill.level}%;"></div>
+        </div>
+      </div>
+    `).join('');
+
+    // Contact Form Handler (WhatsApp Direct to Sharia)
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const subject = document.getElementById('subject').value;
+      const message = document.getElementById('message').value.trim();
+
+      const feedback = document.getElementById('formFeedback');
+      feedback.style.display = 'block';
+      feedback.textContent = `Thank you, ${name}! Opening WhatsApp in a new tab to deliver your message directly to Sharia...`;
+
+      const whatsappText = encodeURIComponent(
+        `Hello Sharia,\n\nName/Organization: ${name}\nEmail: ${email}\nInquiry: ${subject}\nMessage: ${message}`
+      );
+      window.open(`https://wa.me/923122412057?text=${whatsappText}`, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
